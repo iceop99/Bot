@@ -13,14 +13,13 @@
 // If you don't know how to get a bot token, please see the guide here:
 // https://github.com/jagrosh/MusicBot/wiki/Getting-a-Bot-Token
 
-token = MTI0NTAxODQwNzg5Njc0ODEyMg.Ggsckg.Z1Sde4NeJyWX08AIzTHyhugTYvU_XW4tDZLDjY
-
+token = MTI0NT..............................................................
 
 // This sets the owner of the bot
 // This needs to be the owner's ID (a 17-18 digit number)
 // https://github.com/jagrosh/MusicBot/wiki/Finding-Your-User-ID
 
-owner = 931048540761886720
+owner = 123456789
 
 
 // This sets the prefix for the bot
